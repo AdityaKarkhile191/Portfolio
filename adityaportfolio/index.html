@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aditya Karkhile | Interactive Portfolio</title>
+  
+  <!-- FontAwesome & Google Fonts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet"/>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating Particles Canvas -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- Navigation Bar -->
+  <!-- Floating Glassmorphism Navbar -->
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="#hero" class="logo">
+      <span class="logo-badge">AK</span>
+      <span class="logo-text">Aditya<span class="dot">.</span></span>
+    </a>
+    
+    <ul class="nav-links">
+      <li><a href="#hero" class="nav-link active"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="#skills" class="nav-link"><i class="fas fa-code"></i> Skills</a></li>
+      <li><a href="#experience" class="nav-link"><i class="fas fa-briefcase"></i> Experience</a></li>
+      <li><a href="#projects" class="nav-link"><i class="fas fa-layer-group"></i> Projects</a></li>
+      <li><a href="#education" class="nav-link"><i class="fas fa-graduation-cap"></i> Education</a></li>
+    </ul>
+
+    <a href="mailto:adityakarkhile3050@gmail.com" class="nav-cta">
+      <span>Hire Me</span>
+      <i class="fas fa-paper-plane"></i>
+    </a>
+
+    <div class="menu-toggle" id="mobile-menu">
+      <i class="fas fa-bars"></i>
+    </div>
+  </div>
+</nav>
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="hero-content">
+      <div class="badge">Available for Work</div>
+      <h1 class="hero-title">Aditya M. Karkhile</h1>
+      <h2 class="hero-subtitle"> <span id="typewriter"></span><span class="cursor">|</span></h2>
+      <p class="hero-description">
+        Computer Science Engineer specializing in full-stack web applications, scalable backend microservices, and dynamic user interfaces. Based in Pune, Maharashtra.
+      </p>
+      
+      <div class="cta-group">
+        <a href="#projects" class="btn btn-primary">Explore Projects <i class="fas fa-arrow-right"></i></a>
+        <!-- <a href="mailto:adityakarkhile3050@gmail.com" class="btn btn-secondary"><i class="fas fa-paper-plane"></i> Contact Me</a> -->
+      </div>
+
+      <div class="social-bar">
+        <a href="https://www.linkedin.com/in/aditya-karkhile-386455422/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/AdityaKarkhile191" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+       <!-- // <a href="mailto:adityakarkhile3050@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section reveal">
+    <h2 class="section-heading">Technical Arsenal</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-icon"><i class="fab fa-java"></i></div>
+        <h3>Languages</h3>
+        <p>Java, JavaScript (ES6+), HTML5, CSS3</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><i class="fab fa-react"></i></div>
+        <h3>Frontend</h3>
+        <p>React.js, Bootstrap, EJS, Responsive Web Design</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+        <h3>Backend</h3>
+        <p>Node.js, Express.js, REST APIs, Microservices</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><i class="fas fa-database"></i></div>
+        <h3>Database & Tools</h3>
+        <p>MongoDB, Mongoose ORM, Git/GitHub, Postman</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience" class="section reveal">
+    <h2 class="section-heading">Work Experience</h2>
+    <div class="timeline">
+      <div class="timeline-box">
+        <div class="timeline-header">
+          <span class="company">Coding Savvy</span>
+          <span class="period">Pune, India</span>
+        </div>
+        <h3 class="role">Frontend Development Intern</h3>
+        <ul class="timeline-bullets">
+          <li>Architected and deployed an industrial web application for ISKCON Temple using React.js.</li>
+          <li>Engineered modular, reusable UI components, decreasing code redundancy by 25%.</li>
+          <li>Integrated RESTful APIs for real-time dynamic event scheduling and user registrations.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section reveal">
+    <h2 class="section-heading">Featured Projects</h2>
+    <div class="projects-grid">
+
+      <!-- AgriRent -->
+      <div class="project-card">
+        <div class="project-content">
+          <h3 class="project-title">AgriRent</h3>
+          <p class="project-desc">Equipment rental marketplace connecting farm owners with farmers featuring dynamic booking schedules and an AI Assistant for crop disease detection.</p>
+          <div class="tech-tags">
+            <span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>JavaScript</span>
+          </div>
+          <button class="btn-link open-modal" data-title="AgriRent" data-info="Built using Node.js, Express, MongoDB, JavaScript, and CSS. Features modular dashboards for equipment owners and renters, real-time availability tracking, and integrated AI crop diagnostic capabilities.">View Details <i class="fas fa-external-link-alt"></i></button>
+        </div>
+      </div>
+
+      <!-- Sigma GPT -->
+      <div class="project-card">
+        <div class="project-content">
+          <h3 class="project-title">Sigma GPT</h3>
+          <p class="project-desc">AI conversational platform with responsive UI controls, structured Express microservices, and asynchronous external model execution.</p>
+          <div class="tech-tags">
+            <span>React.js</span><span>Node.js</span><span>REST API</span><span>WebSockets</span>
+          </div>
+          <button class="btn-link open-modal" data-title="Sigma GPT" data-info="Constructed using React.js, Node.js, Express.js, and WebSockets. Features asynchronous multi-threading communication with external AI services, low-latency state delivery, and adaptive UI layouts.">View Details <i class="fas fa-external-link-alt"></i></button>
+        </div>
+      </div>
+
+      <!-- WanderLust -->
+      <div class="project-card">
+        <div class="project-content">
+          <h3 class="project-title">WanderLust</h3>
+          <p class="project-desc">Feature-rich travel listing web application with full CRUD functionality, secure user authentication, interactive maps, and dynamic media uploads.</p>
+          <div class="tech-tags">
+            <span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Bootstrap</span>
+          </div>
+          <button class="btn-link open-modal" data-title="WanderLust" data-info="Full-stack web application developed using Node.js, Express, MongoDB, EJS, and Bootstrap. Implements image upload pipelines, session-based authentication, and map geolocation integrations.">View Details <i class="fas fa-external-link-alt"></i></button>
+        </div>
+      </div>
+
+      <!-- Weather Dashboard -->
+      <div class="project-card">
+        <div class="project-content">
+          <h3 class="project-title">Weather Dashboard</h3>
+          <p class="project-desc">Real-time weather tracking application pulling live meteorological datasets via asynchronous REST API requests with dynamic UI forecasting.</p>
+          <div class="tech-tags">
+            <span>React.js</span><span>REST API</span><span>JavaScript</span><span>CSS3</span>
+          </div>
+          <button class="btn-link open-modal" data-title="Weather Dashboard Application" data-info="Built with React.js, REST APIs, JavaScript, and CSS3. Features optimized state updates, location-based query detection, and continuous weather forecasts.">View Details <i class="fas fa-external-link-alt"></i></button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="section reveal">
+    <h2 class="section-heading">Education</h2>
+    <div class="education-cards">
+      <div class="edu-card">
+        <div class="edu-year">2022 – 2026</div>
+        <h3>Bachelor of Engineering (B.E.) in Computer Science</h3>
+        <h4>RMD Sinhgad School of Engineering, Warje, Pune</h4>
+        <div class="edu-score">CGPA: 7.44 / 10.0</div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-year">2022</div>
+        <h3>Higher Secondary Certificate (HSC)</h3>
+        <h4>Chandmal Tarachand Bora College, Shirur</h4>
+        <div class="edu-score">Percentage: 67.50%</div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-year">2020</div>
+        <h3>Secondary School Certificate (SSC)</h3>
+        <h4>Balaji English Medium School, Shirur</h4>
+        <div class="edu-score">Percentage: 81.20%</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Details Modal -->
+  <div id="project-modal" class="modal">
+    <div class="modal-body">
+      <span class="close-modal">&times;</span>
+      <h2 id="modal-title">Project Title</h2>
+      <p id="modal-text">Project details description text goes here.</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; Aditya Mukchand Karkhile. Crafted with JavaScript, CSS, & HTML.</p>
+  </footer>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
